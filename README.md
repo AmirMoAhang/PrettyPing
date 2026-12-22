@@ -90,7 +90,7 @@ Inspired by Linux `prettyping` — engineered for Windows Terminal with accurate
 Clone the repository and run the installer script:
 
 ```powershell
-git clone https://github.com/<your-username>/PrettyPing-Windows.git
+git clone https://github.com/AmirMoAhang/PrettyPing.git
 cd PrettyPing-Windows
 pwsh -File .\Install.ps1
 ```
